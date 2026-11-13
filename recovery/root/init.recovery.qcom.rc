@@ -36,8 +36,10 @@ on fs
     mkdir /firmware
     mount vfat /dev/block/bootdevice/by-name/modem /firmware ro
 
- on boot
-
+on boot
+    start keymaster-4-0
+    start gatekeeper-1-0
+    start qseecomd
     start health-hal-2-0
 
 service qseecomd /system/bin/qseecomd
