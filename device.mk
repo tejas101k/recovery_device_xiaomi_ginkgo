@@ -9,6 +9,9 @@ PRODUCT_PACKAGES_ENG += \
 # Custom ROM asserts
 TARGET_OTA_ASSERT_DEVICE := ginkgo,willow
 
+# Fastbootd
+TW_INCLUDE_FASTBOOTD := true
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
