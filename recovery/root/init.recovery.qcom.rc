@@ -37,15 +37,6 @@ on fs
     mkdir /firmware
     mount vfat /dev/block/bootdevice/by-name/modem /firmware ro
 
-service variant-script /system/bin/variant-script.sh
-    user root
-    group root
-    disabled
-    oneshot
-    seclabel u:r:recovery:s0
-
  on boot
-     chmod 0777 /system/bin/variant-script.sh
-     start variant-script
 
     start health-hal-2-0
