@@ -57,6 +57,14 @@ if [ "$1" = "$FDEVICE" -o "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
     # Backup & File Systems
     export OF_SKIP_MULTIUSER_FOLDERS_BACKUP=1
 
+    # Display / Notch / Status Bar
+    export OF_SCREEN_H=2340
+    export OF_STATUS_H=72
+    export OF_STATUS_INDENT_LEFT=72
+    export OF_STATUS_INDENT_RIGHT=55
+    export OF_HIDE_NOTCH=1
+    export OF_CLOCK_POS=1
+
     # Binaries & Core Tools
     export FOX_REPLACE_TOOLBOX_GETPROP=1
     export FOX_USE_TAR_BINARY=1
